@@ -16,7 +16,7 @@ package() {
 	ar x WolframScript_15_LINUX64_amd64.deb
 	tar Jxf data.tar.xz
 	install -Dm 0755 opt/Wolfram/WolframScript/bin/wolframscript -t "${pkgdir}"/usr/local/bin/
-	install -D opt/Wolfram/WolframScript/share/man/man1/wolframscript.1 -t "${pkgdir}"/usr/local/share/man/man1
-	cp -r --no-preserve=ownership "${srcdir}/usr/share/" "${pkgdir}/usr/local/share"   
+	install -D opt/Wolfram/WolframScript/share/man/man1/wolframscript.1 -t "${pkgdir}"/usr/local/man/man1
+	install -d usr/share/ "${pkgdir}/usr/local/share"   
 
 }
